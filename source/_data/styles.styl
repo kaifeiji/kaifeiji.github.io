@@ -1,0 +1,21 @@
+$wenkai-font = wenkaiCritical, 'Site WenKai', 'LXGW WenKai Screen', 'STKaiti', 'Kaiti SC', 'KaiTi', '楷体', sans-serif
+$mincho-font = minchoCritical, 'Site Mincho', Huiwen-mincho, KingHwaOldSong-MN, 'Songti SC', SimSun, '宋体', STSong, serif
+
+.post-body
+  font-family: $wenkai-font
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  strong,
+  b
+    font-family: $wenkai-font
+    font-weight: 500
+    -webkit-text-stroke: 0.15px currentColor
+
+.posts-expand .post-title,
+.posts-expand .post-title-link
+  font-family: $mincho-font
