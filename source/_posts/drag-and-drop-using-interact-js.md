@@ -2,7 +2,7 @@
 title: 用interact.js实现拖拽、缩放、吸附
 date: 2023-07-01 17:15:43
 categories:
-- JavaScript
+- 前端
 tags:
 - drag
 - drop
